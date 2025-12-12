@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GetPaid — Investment Consulting</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0a1a33;
+      color: #ffffff;
+    }
+    header {
+      background-color: #0f2447;
+      padding: 15px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .logo svg {
+      margin-right: 10px;
+    }
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 16px;
+    }
+    section {
+      padding: 60px 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .hero {
+      text-align: center;
+      padding: 120px 20px;
+      background: linear-gradient(#0a1a33, #0f2447);
+    }
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+    .btn {
+      background-color: #1a73e8;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .card {
+      background-color: #11284d;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #0f2447;
+      margin-top: 40px;
+    }
+    input, textarea {
+      border: none;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+    input:focus, textarea:focus {
+      outline: 2px solid rgba(26,115,232,0.2);
+    }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 32px; }
+      nav a { margin-left: 10px; font-size: 14px; }
+      header { padding: 12px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2L2 7l10 5 10-5-10-5zm0 7l-10-5v10l10 5 10-5V4l-10 5zm0 0v10" stroke="white" stroke-width="2" fill="none" />
+      </svg>
+      GetPaid
+    </div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#testimonies">Testimonies</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Grow Your Wealth. Invest Smarter.</h1>
+    <p>Professional investment guidance for individuals worldwide.</p>
+    <a href="#contact" class="btn">Book a Consultation</a>
+  </section>
+
+  <section id="about">
+    <h2>About GetPaid</h2>
+    <p>GetPaid provides expert investment consulting services for clients across the globe. We help you understand how to invest in stocks, manage risks, and grow your financial future. We do not take direct deposits — we guide you to invest safely through verified platforms.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="card">
+      <h3>Investment Consulting</h3>
+      <p>Learn how to buy stocks, diversify smartly, and avoid common financial mistakes.</p>
+    </div>
+    <div class="card">
+      <h3>Portfolio Guidance</h3>
+      <p>We help you build a personalized investment strategy based on your goals.</p>
+    </div>
+    <div class="card">
+      <h3>Crypto Guidance</h3>
+      <p>Understand how to safely buy, store, and hold Bitcoin and other assets.</p>
+    </div>
+  </section>
+
+  <section id="testimonies">
+    <h2>Client Testimonies</h2>
+    <div class="card"><p>“Amazing guidance! My portfolio has grown steadily.” — USA 🇺🇸</p></div>
+    <div class="card"><p>“Clear and professional support. Highly recommended.” — UK 🇬🇧</p></div>
+    <div class="card"><p>“Helped me understand investing from scratch.” — Nigeria 🇳🇬</p></div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact / Investor Chat</h2>
+    <p>If you have questions or need early withdrawal guidance, message us below.</p>
+    <form onsubmit="alert('Form submission is a demo — set up a backend or use a service like Formspree to receive messages.'); return false;">
+      <label>Name</label><br />
+      <input type="text" style="width:100%;padding:10px;margin-bottom:10px;" required /><br />
+      <label>Email</label><br />
+      <input type="email" style="width:100%;padding:10px;margin-bottom:10px;" required /><br />
+      <label>Message</label><br />
+      <textarea style="width:100%;padding:10px;height:120px;" required></textarea><br />
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 GetPaid. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
